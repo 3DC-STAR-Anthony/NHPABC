@@ -1,7 +1,5 @@
 # NHPABC
 
-[![GitHub stars](https://img.shields.io/github/stars/3DC-STAR-Anthony/NHPABC?style=flat&logo=github)](https://github.com/3DC-STAR-Anthony/NHPABC/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/3DC-STAR-Anthony/NHPABC?style=flat&logo=github)](https://github.com/3DC-STAR-Anthony/NHPABC/forks)
 [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.cell.2026.07.045-blue)](https://doi.org/10.1016/j.cell.2026.07.045)
 [![Interactive Atlas](https://img.shields.io/badge/Interactive_Atlas-NHPABC-green)](https://db.cngb.org/stomics/nhpabc/)
 [![CNGB Data](https://img.shields.io/badge/CNGB-CNP0004459-orange)](https://db.cngb.org/search/project/CNP0004459)
