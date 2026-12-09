@@ -109,7 +109,3 @@ For questions about the study or data access, please contact the corresponding a
 For code-specific issues, please open a [GitHub Issue](https://github.com/3DC-STAR-Anthony/NHPABC/issues).
 
 ---
-
-## 📄 License
-
-This project is released under the [MIT License](LICENSE) *(update if different)*.
