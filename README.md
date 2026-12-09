@@ -82,10 +82,6 @@ NHPABC/
     └── Web-atlas data construction
 ```
 
-> **Note:** Some script filenames include Chinese characters reflecting the original working language of the project. Each reorganized script in `Script_2026/NHPABC` contains a standard file header indicating its category, purpose, and original path.
-
----
-
 ## 📚 Citation
 
 If you use code or data from this repository, please cite:
