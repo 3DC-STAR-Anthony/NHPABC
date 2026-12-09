@@ -33,53 +33,6 @@ Integration with human brain aging and neurodegeneration datasets reveals both s
 | **Issue tracker** | [GitHub Issues](https://github.com/3DC-STAR-Anthony/NHPABC/issues) |
 
 ---
-
-## 📁 Repository Structure
-
-Scripts and utilities are organized by analytical function rather than by figure number, making it easier to locate and reuse code.
-
-```text
-NHPABC/
-├── 01_预处理与质控/          # Preprocessing & QC
-│   ├── DoubletFinder, emptyDrops, CellBender
-│   ├── MT / gene-count filtering
-│   └── QC visualization scripts
-├── 02_细胞注释/              # Cell annotation
-│   ├── Cell-type and subtype annotation per brain region
-│   └── Marker gene mapping (PFC, hippocampus, striatum, etc.)
-├── 03_多组学整合/            # Multi-omic integration
-│   ├── DORC / FigR / Signac anchor integration
-│   ├── optMatch pairing and RNA-ATAC correlation
-│   └── Joint UMAP / coverage plots
-├── 04_细胞通讯/              # Cell–cell communication
-│   ├── CellChat (build / inference / comparison / plotting)
-│   ├── CellPhoneDB and MDS/UMAP analysis
-│   └── CCI statistics and Mfuzz
-├── 05_伪时间与轨迹/          # Pseudotime & trajectory
-│   ├── kNN stimulus-response time
-│   └── Lineage / state inference
-├── 06_差异表达与富集/        # Differential expression & enrichment
-│   ├── MAST, age coefficient calculation
-│   ├── GO / KEGG / GSEA and Metascape
-│   └── Disease signature gene analysis
-├── 07_染色质与motif/         # Chromatin & motif
-│   ├── ATAC QC / Arrow files, bigWig merging
-│   ├── SCENIC / GRN inference and motif scanning
-│   └── Peak-age correlation analysis
-├── 08_遗传与GWAS/            # Genetics & GWAS
-│   ├── SCAVENGE trait enrichment
-│   ├── LDSC (munge_sumstats / make_annot / h2-cts)
-│   └── SNP-to-peak mapping
-├── 09_绘图与配色/            # Plotting & color schemes
-│   ├── Templates: Bar / Vln / Feature / Dot / Box / Volcano / Heatmap
-│   └── Project color dictionary and module scoring
-├── 10_通用工具/              # General utilities
-│   ├── Path lists, useful commands, helper functions
-│   └── Disease gene lists and shared R utilities
-└── 11_数据上传与网站/        # Data upload & website
-    ├── CNGB upload scripts and checklists
-    ├── md5 checksum generation
-    └── Web-atlas data construction
 ```
 
 ## 📚 Citation
