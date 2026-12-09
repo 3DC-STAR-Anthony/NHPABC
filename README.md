@@ -33,7 +33,6 @@ Integration with human brain aging and neurodegeneration datasets reveals both s
 | **Issue tracker** | [GitHub Issues](https://github.com/3DC-STAR-Anthony/NHPABC/issues) |
 
 ---
-```
 
 ## 📚 Citation
 
